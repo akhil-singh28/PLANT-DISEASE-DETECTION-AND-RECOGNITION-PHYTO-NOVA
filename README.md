@@ -604,7 +604,7 @@ Its corresponding labels are saved in:
 models/phytonova_mobilenetv2_improved_labels.txt
 ```
 
-Training history:
+Training History:
 
 ```text
 results/phytonova_improved_training_history.json
