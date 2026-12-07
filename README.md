@@ -727,7 +727,7 @@ Run:
 results/phytonova_training_accuracy.png
 ```
 
-This graph compares training accuracy and validation accuracy across epochs.
+This graph compares training Accuracy and validation accuracy across epochs.
 
 **Training and Validation Loss**
 
