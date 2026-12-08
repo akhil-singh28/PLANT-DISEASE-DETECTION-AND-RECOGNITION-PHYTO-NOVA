@@ -1084,5 +1084,7 @@ Phyto Nova provides a foundation for further research and development in AI-assi
 **Backend:** FastAPI  
 **Frontend:** React Native + Expo  
 **Chatbot:** Google Gemini API  
-**Supported Categories:** 27 plant leaf classes  
+**Supported Categories:** 27 Plant leaf classes  
 **Current Evaluation Accuracy:** 51.34% 
+
+
